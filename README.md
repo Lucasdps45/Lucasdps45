@@ -47,7 +47,7 @@ Pipeline de dados que automatiza a coleta de qualidade do ar via API OpenWeather
 - Visualização em tempo real de métricas de poluição do ar
 - Arquitetura modular e limpa
 
-#### 🔍 [Site Monitor API](https://github.com/Lucasdps45/site-monitor-api)
+#### 🔍 [Site Monitor API](https://github.com/Lucasdps45/SiteMonitorAPI)
 API para monitoramento de disponibilidade de sites, com health checks assíncronos agendados, detecção automática de incidentes e endpoints de relatórios — totalmente containerizada.
 - **Stack:** FastAPI · PostgreSQL · APScheduler · Docker Compose
 - Health checks assíncronos com agendamento automático via APScheduler
